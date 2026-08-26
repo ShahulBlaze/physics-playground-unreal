@@ -33,7 +33,7 @@ A small interactive Unreal Engine 5 scene built to explore real-time physics sim
 <!-- Add your screenshots here -->
 | Wide shot | Ramp | Dominoes | Seesaw |
 |---|---|---|---|
-| ![](screenshots/
+| | ![](screenshots/
 ) | ![](screenshots/
 ) | ![](screenshots/
 ) | ![](screenshots/
