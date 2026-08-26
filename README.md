@@ -33,10 +33,7 @@ A small interactive Unreal Engine 5 scene built to explore real-time physics sim
 <!-- Add your screenshots here -->
 | Wide shot | Ramp | Dominoes | Seesaw |
 |---|---|---|---|
-| <img width="1920" height="1029" alt="Wide" src="https://github.com/user-attachments/assets/262a9af9-e29d-490a-b7ed-06d878fcd4a8" />
-| <img width="1920" height="1029" alt="Ramp" src="https://github.com/user-attachments/assets/feb68150-dfa4-4aa6-a80d-9c8cc78f14b5" />
-| <img width="1920" height="1029" alt="Domino" src="https://github.com/user-attachments/assets/f9ce4334-a19f-454e-be57-eec30637da59" />
-| <img width="1920" height="1029" alt="SeeSaw" src="https://github.com/user-attachments/assets/9d58d4e2-fe6d-4689-96be-efef7092dd95" />
+| <img width="1920" height="1029" alt="Wide" src="https://github.com/user-attachments/assets/262a9af9-e29d-490a-b7ed-06d878fcd4a8" />| <img width="1920" height="1029" alt="Ramp" src="https://github.com/user-attachments/assets/feb68150-dfa4-4aa6-a80d-9c8cc78f14b5" />| <img width="1920" height="1029" alt="Domino" src="https://github.com/user-attachments/assets/f9ce4334-a19f-454e-be57-eec30637da59" />| <img width="1920" height="1029" alt="SeeSaw" src="https://github.com/user-attachments/assets/9d58d4e2-fe6d-4689-96be-efef7092dd95" />
 
 ---
 
