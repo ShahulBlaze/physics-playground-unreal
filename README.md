@@ -51,12 +51,9 @@ A small interactive Unreal Engine 5 scene built to explore real-time physics sim
 - **Scripting:** Blueprints
 - **Systems used:** Physics simulation, Physics Constraints, grid-snapped actor placement, dynamic materials, lighting (Directional Light + Sky Light)
 ---
-## 🚀 Opening This Project
+📦 Project Files
 
-1. Clone or download this repository
-2. Open `PhysicsPlayground.uproject` in Unreal Engine 5
-3. Open the `PhysicsPlayground` level from the Content Browser
-4. Press Play
+This is a Blueprints-only build, showcased here through the demo video and screenshots above rather than the raw .uproject files. Happy to share the full project on request.
 
 ---
 
